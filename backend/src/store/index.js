@@ -2,7 +2,10 @@ import { createStore } from "vuex" ;
 
 const store = createStore ( {
     state: {
-        test: '1234666666666',
+       user: {
+            token: 123,
+            data: {},
+       }
     },
     getters: {},
     actions: {},
